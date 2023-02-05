@@ -6,8 +6,8 @@ Table of Contents (update links):
 
 [Model and Engine](https://github.com/attishab/SpencerRoll/wiki/1.-Model-and-Engine)
 
-[APIs and Controller](https://github.com/attishab/SpencerRoll/wiki/3.-APIs-and-Controller)
+[APIs and Controller](https://github.com/attishab/SpencerRoll/wiki/2.-APIs-and-Controller)
 
-[View UIUX](https://github.com/attishab/SpencerRoll/wiki/4.-View-UIUX)
+[View UIUX](https://github.com/attishab/SpencerRoll/wiki/3.-View-UIUX)
 
 [Team Roster](https://github.com/attishab/SpencerRoll/wiki/Team-Roster)
