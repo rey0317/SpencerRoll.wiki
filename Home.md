@@ -1,6 +1,6 @@
-Welcome to the SpencerRoll wiki!
+# Welcome to the SpencerRoll wiki!
 
-Table of Contents:
+## Table of Contents:
 
 [Getting Started](https://github.com/attishab/SpencerRoll/wiki/0.-Getting-Started)
 
