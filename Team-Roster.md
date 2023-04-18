@@ -1,10 +1,8 @@
-Anshul
+Anshul: Designed the keychain and handled storing all user data within the keychain.  
 
-Brandon
+En Rui: Created initial login view and helped design overall UI/UX
 
-En Rui
+Joshua: Developed minting framework and handled generating and sending the smart contract to the Goerli test network.
 
-Joshua
-
-Karthik
+Karthik: Designed overall UI/UX, developed QR code scanning and functionality, and designed event menu page. 
 
